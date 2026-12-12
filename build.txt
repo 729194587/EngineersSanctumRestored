@@ -1,5 +1,5 @@
 displayName = Calamity: Engineer's Sanctum Restored
-author = Xingyu
+author = mio家的蓝白碗
 homepage = https://github.com/729194587/EngineersSanctumRestored
 version = 1.0.0
 side = Client
