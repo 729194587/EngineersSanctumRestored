@@ -2,4 +2,4 @@ displayName = Calamity: Engineer's Sanctum Restored
 version = 1.0.0
 side = Client
 modReferences = CalamityMod, CalamityModMusic
-buildIgnore = README.md, description_workshop.txt, *.ogg, *.tmod
+buildIgnore = README.md, description_workshop.txt, icon_workshop.png, *.ogg, *.tmod
