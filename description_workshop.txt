@@ -3,6 +3,8 @@ Hear Heart Plus Up!'s original [i]Engineer's Sanctum[/i] again when you step int
 
 [b]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2824688072]Calamity Mod[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2824688266]Calamity Mod Music[/url] from the Steam Workshop.[/b] Enable all three mods and reload. No server installation or new world is needed.
 
-Calamity still decides when the music plays. This client-side add-on reads the original track from the legacy version included in the Music subscription. If that file is missing or has changed, the current theme keeps playing.
+Calamity still decides when the music plays. This client-side add-on reads the original track from the 2022.9 folder of your Calamity Mod Music Workshop installation. Keep the current version enabled. If the legacy recording is missing or has changed, the current theme keeps playing.
 
 Unofficial add-on. Music by Heart Plus Up! No audio is bundled or downloaded by this mod.
+
+[url=https://github.com/729194587/EngineersSanctumRestored]Source code[/url] | [url=https://github.com/729194587/EngineersSanctumRestored/issues]Report an issue[/url]

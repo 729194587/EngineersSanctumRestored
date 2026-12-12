@@ -1,4 +1,6 @@
 displayName = Calamity: Engineer's Sanctum Restored
+author = Xingyu
+homepage = https://github.com/729194587/EngineersSanctumRestored
 version = 1.0.0
 side = Client
 modReferences = CalamityMod, CalamityModMusic
